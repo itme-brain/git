@@ -26,3 +26,6 @@
 # Enable per-project with: git config --local commit.gpgSign true
 [commit]
 	gpgSign = false
+
+[url "git@github.com:"]
+	pushInsteadOf = https://github.com/
