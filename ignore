@@ -12,3 +12,9 @@ dist-newstyle
 .nuxt/
 .output/
 dist
+
+# Generated ctags files
+tags
+tags.lock
+tags.temp
+tags.files
